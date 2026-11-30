@@ -9,5 +9,7 @@
   :components ((:module "src"
                 :components
                 ((:file "config")
-		 (:file "files")
+                 (:file "files")
+                 (:file "data")
+                 (:file "templates")
                  (:file "cl-cv")))))
