@@ -2,7 +2,7 @@ cl-cv
 
 Common Lisp Resume Generator
 
-Edit src/templates.lisp and src/data.lisp. Output is saved in /output/.o
+Edit src/templates.lisp and src/data.lisp. Output is saved in /output/
 
 Evaluate:
 
