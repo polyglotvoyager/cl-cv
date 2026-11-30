@@ -25,7 +25,7 @@
         <ul>
           <li>B.S. in Mathematical and Computational Science &mdash; Stanford University, CA.
           </li>
-          <li>Fluent in English and Brazilian Portuguese. Intermediate knowledge of Italian.
+          <li>Fluent in English and Brazilian Portuguese. Intermediate knowledge of Italian. Basic knowledge of Mandarin and French.
           </li>
         </ul>
       </div>
