@@ -1,10 +1,9 @@
 (in-package :cl-cv)
 
-(defun convert-professional-education (out-filename)
+(defun generate-resume (companies-list out-filename)
   "Main function, saves to given filename in /output/ directory.
-Change *asof-2026-11-30* below to different content in data.lisp."
-
-  (let ((data-source *asof-2026-11-30*))
+Pass a data list, such as *companies-nov-2026*, defined in data.lisp."
+  (let ((data-source companies-list))
     (with-out-to-file (full-out-path out-filename)
       (format out *professional-education*
               (convert-professional-data data-source)))))
