@@ -13,7 +13,7 @@ Change *asof-2026-11-30* below to different content in data.lisp."
   (mapcar #'format-professional data))
 
 (defun format-professional (entry)
-  (format nil "      <div>
+  (apply #'format nil "      <div>
         <h3>~A</h3>
         <div>
           <div class='prof-header-container'>
@@ -26,7 +26,4 @@ Change *asof-2026-11-30* below to different content in data.lisp."
         </div>
       </div>
 "
-          (first entry)
-          (second entry)
-          (third entry)
-          (fourth entry)))
+         entry))

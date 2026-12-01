@@ -5,7 +5,7 @@
 <html lang='en'>
   <head>
     <meta charset='utf-8'>
-    <meta name='description' content='Generated with resume-build'>
+    <meta name='description' content='Generated with cl-cv'>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <link rel='stylesheet' href='resume_build_v1.css'>
     <title>Heitor Chang - Resume
