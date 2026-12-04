@@ -3,7 +3,7 @@
 (defparameter *belgingur*
   '("Belgingur, LLC., Reykjavik, Iceland (Remote)"
     "Senior Back-End Engineer"
-    "Jan. 2024 to present"
+    "Jan. 2024 – present"
 
     ("Created a data processing pipeline to convert weather forecasts and observations into the company's proprietary format and its machine learning system."
 
@@ -18,7 +18,7 @@
 (defparameter *freelance-2023*
   '("Freelance Software Developer, São Paulo, SP"
     "Senior Full-Stack Developer"
-    "Mar. 2023 to Dec. 2023"
+    "Mar. 2023 – Dec. 2023"
 
     ("Created REST APIs in Python with FastAPI, backed by PostgreSQL, and deployed to Google Cloud to compare time series data between observed and forecasted precipitation."
 
@@ -27,7 +27,7 @@
 (defparameter *mediafly*
   '("Mediafly, Inc., Chicago, IL (Remote)"
     "Senior Software Engineer, Data and Client Squad"
-    "Aug. 2022 to Feb. 2023"
+    "Aug. 2022 – Feb. 2023"
 
     ("Extended a Python back-end service handling customer integration with Salesforce's API to allow the creation of new objects with custom metadata."
 
@@ -36,7 +36,7 @@
 (defparameter *tempo-ok*
   '("Tempo OK Tecnologia em Meteorologia Ltd., São Paulo, SP"
     "Senior Full-Stack Developer"
-    "June 2020 to Aug. 2022"
+    "June 2020 – Aug. 2022"
 
     ("Architected the company website in Django with custom user management and JWT authentication."
 
@@ -47,7 +47,7 @@
 (defparameter *pontual*
   '("Pontual Export and Import Ltd., São Paulo, SP"
     "Full-Stack Developer"
-    "Jan. 2014 to June 2020"
+    "Jan. 2014 – June 2020"
 
     ("Used moving average indicators in a Django project to predict the demand for 600 products and calculate ideal amounts for restocking."
 

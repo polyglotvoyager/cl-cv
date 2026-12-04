@@ -1,4 +1,4 @@
-(defpackage :cl-cv (:use :asdf :uiop :cl))
+(defpackage :cl-cv (:use :asdf :uiop :cl) (:export generate-resume))
 (in-package :cl-cv)
 
 (defsystem "cl-cv"

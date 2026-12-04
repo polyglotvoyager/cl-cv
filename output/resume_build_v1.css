@@ -127,7 +127,7 @@ div.prof-dates {
 
 .prof-header-container {
     width: 100%;
-    font-style: italic;
+    font-weight: bold;
 }
 
 .prof-header-title {
@@ -136,6 +136,8 @@ div.prof-dates {
 
 .prof-header-dates {
     text-align: right;
+    font-weight: normal;
+    font-style: italic;
 }
 
 #pontual {

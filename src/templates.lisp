@@ -19,13 +19,30 @@
     <div id='professional'>
       <h2>Professional Experience</h2>
 ~{~A~}    </div>
+
+    <div id='skills'>
+      <h2>Technical Skills</h2>
+      <div>
+        <ul>
+          <li><strong>Languages & Databases:</strong> Python, JavaScript, Bash, PostgreSQL.
+          </li>
+
+          <li><strong>Frameworks & Libraries:</strong> NumPy, FastAPI, Flask, Django, Vue.
+          </li>
+
+          <li><strong>Cloud:</strong> Google Cloud Platform (Cloud Run).
+          </li>
+        </ul>
+      </div>
+    </div>
+
     <div id='education'>
       <h2>Education</h2>
       <div>
         <ul>
-          <li>B.S. in Mathematical and Computational Science, Stanford University, CA.
+          <li><strong>B.S. in Mathematical and Computational Science</strong>, Stanford University, CA.
           </li>
-          <li>Fluent in English and Brazilian Portuguese. Intermediate knowledge of Italian. Basic knowledge of Mandarin and French.
+          <li>Fluent in <strong>English</strong> and <strong>Brazilian Portuguese</strong>. Intermediate knowledge of <strong>Italian</strong>. Basic knowledge of <strong>Mandarin</strong> and <strong>French</strong>.
           </li>
         </ul>
       </div>
